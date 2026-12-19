@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wi-Fi referral icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#086D43"/>
+  <path d="M13 27c11-11 27-11 38 0" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M22 37c6-6 14-6 20 0" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="32" cy="47" r="4.5" fill="#C1F9D7"/>
+</svg>
